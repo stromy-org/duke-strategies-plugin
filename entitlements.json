@@ -11,9 +11,9 @@
     "toolkit",
     "toolkit-mcp"
   ],
-  "generated_at": "2026-11-10T03:38:35Z",
-  "parent_sha": "7e12d4737efb4b08246d5a4b374c683f184a561f",
+  "generated_at": "2026-12-10T05:25:13Z",
+  "parent_sha": "732a12597f0104df8e47383d30c9f2d9b639d2e7",
   "repo": "stromy-org/duke-strategies-plugin",
   "schema": 1,
-  "seq": 4
+  "seq": 5
 }
