@@ -72,6 +72,6 @@ mcp_servers:
     url: https://toolkit-mcp.agreeablesand-310c38a5.swedencentral.azurecontainerapps.io/mcp
 plugin_name: Duke Strategies Deliverables
 plugin_slug: duke-strategies
-provider_targets: openai,codex,claude,cursor,copilot,vscode,kiro
+provider_targets: openai,codex,claude,cursor,copilot,vscode,kiro,antigravity
 repo_slug: duke-strategies-plugin
 version: 0.1.0
