@@ -8,7 +8,7 @@ schema_version: 1
 identity:
   name: duke-strategies
   display_name: Duke Strategies
-  version: 0.5.98
+  version: 0.5.99
   description: Plugin for Duke Strategies branded deliverables
   author:
     name: stromy-org
@@ -111,6 +111,7 @@ portable_capabilities:
     - kit-proposal
     - kit-prospect-contact
     - kit-guide
+    - kit-media-monitor
     mcp_servers:
     - toolkit
 skills:
@@ -164,6 +165,7 @@ skills:
   - format-branded-pdf
   - format-explainer-video
   - format-project-record
+  - kit-media-monitor
   provider_extras:
   - skill: format-workspace-cowork
     providers:
