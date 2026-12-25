@@ -723,6 +723,17 @@
           }
         }
       }
+    },
+    "typography": {
+      "smallTitle": {
+        "face": "label",
+        "case": "uppercase",
+        "tracking": "0.18em",
+        "marker": "coral rule",
+        "usage": "eyebrows / overlines / rail labels / table label column — Montserrat caps, one family (board 01 T6)",
+        "family": "Montserrat",
+        "weight": "500"
+      }
     }
   },
   "surfaceExpression": {
@@ -6713,6 +6724,6 @@
       "photo"
     ],
     "images_count": 113,
-    "sha256": "ab0dbf96fda9faf81efb06f8b641da99649d2013da6cd70fdbdd4cc6198f44fb"
+    "sha256": "eb03801962c6ee25a29fda32849f8c82351e6c7e403345dafc3fe2db61283708"
   }
 }
