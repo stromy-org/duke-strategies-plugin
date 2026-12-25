@@ -2,6 +2,7 @@
   "display_name": "Duke Strategies",
   "colors": {
     "primary": "#222222",
+    "accent": "#e0705a",
     "ink": "#3a393c",
     "surface": "#ffffff"
   },
