@@ -97,11 +97,6 @@
     "maxHeight": "50pt",
     "sizing": "contain"
   },
-  "favicons": {
-    "32": "logos/favicon-32.png",
-    "192": "logos/favicon-192.png",
-    "appleTouch180": "logos/apple-touch-icon-180.png"
-  },
   "images": {
     "catalog": [
       {
