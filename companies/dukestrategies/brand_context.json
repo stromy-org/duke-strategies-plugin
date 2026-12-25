@@ -385,6 +385,11 @@
       "divider-minimal",
       "divider-short"
     ],
+    "authoredMotifs": [
+      "Dutch bridge photography — spans (Erasmusbrug, Zeelandbrug, Nesciobrug, Willemsbrug, De Oversteek), structural detail (pylons, cable fans, undersides) and material macro (cable strands, anchorages, rivets, plate) — three themes, one library",
+      "Cable-span fan as the corner signature on covers, dividers and panels",
+      "A coral rule: 3px down the left margin of document pages; 48×4px under section headers"
+    ],
     "visual_grammar": {
       "motifs": {
         "status": "approved",
@@ -6708,6 +6713,6 @@
       "photo"
     ],
     "images_count": 113,
-    "sha256": "481436e65324816e287f1a3d33cbc0e8d09133c7e97cc6468bdc9f28f4ba0462"
+    "sha256": "ab0dbf96fda9faf81efb06f8b641da99649d2013da6cd70fdbdd4cc6198f44fb"
   }
 }
