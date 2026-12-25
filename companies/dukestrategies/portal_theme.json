@@ -1,0 +1,30 @@
+{
+  "display_name": "Duke Strategies",
+  "colors": {
+    "primary": "#222222",
+    "ink": "#3a393c",
+    "surface": "#ffffff"
+  },
+  "fonts": {
+    "heading": {
+      "family": "Montserrat",
+      "fallback": "Century Gothic, Arial, sans-serif"
+    },
+    "body": {
+      "family": "Montserrat",
+      "fallback": "Century Gothic, Arial, sans-serif"
+    }
+  },
+  "logo": {
+    "light": {
+      "sha256": "de925c69faf992e6fcebba9d0d1bcf93bf441fb0e9eddc59d6a0cffadffa3d50",
+      "format": "svg"
+    },
+    "dark": {
+      "sha256": "310401c24a07b323795041f41ce91890b69aabdd6ffe2cf1a462014499aa01ae",
+      "format": "png"
+    }
+  },
+  "radius": 12,
+  "accentDevice": "none"
+}
