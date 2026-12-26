@@ -2217,8 +2217,8 @@
       "backgroundTreatment": "solid",
       "surfaceFinish": "glossy",
       "borderStyle": "thin-line",
-      "shadowDepth": "deep",
-      "cornerRadius": "12px",
+      "shadowDepth": "subtle",
+      "cornerRadius": "sharp",
       "overlayStyle": "ink-scrim",
       "patternDensity": "faint-cable-fan"
     },
@@ -2242,8 +2242,8 @@
     },
     "components": {
       "navigation": "top-bar-expanded",
-      "cards": "deep-shadow",
-      "buttons": "outline-ink",
+      "cards": "edge-to-edge-pictures",
+      "buttons": "outline-ink-filled-on-coral",
       "forms": "standard",
       "imagePresentation": "rectangular",
       "testimonials": "card-with-photo",
@@ -2440,13 +2440,13 @@
     "_splitNote": "The visual expression realizes a Ruler/luxury surface archetype (website.archetype=ruler, website.aesthetic=luxury; dark structural primary, controlled high contrast, architectural motif). The strategic identity remains Sage. These are not a conflict — the expression is how the Sage identity is presented to the world: with authority, structure, and controlled elegance.",
     "principles": [
       "Structure first: ink carries the structural weight — #222222 for type, table headers and rails, #141414 as the near-black canvas for dark sections, covers and chart panels. Coral is the signature, not the structure.",
-      "One large fill, deliberately: the coral block is a section canvas that carries the key message in white type (board 01 — the live site's own rhythm). Everywhere else coral stays on lines and the motif: rules, the cable-span fan, chart highlights (board 02 — lines and motif only). Never a photo wash, a gradient or a heading colour.",
+      "One large fill, deliberately: the coral block is a section canvas that carries the key message, in white type on slides and in print and in ink type on the website, where white on coral (2.5:1) fails the contrast rule (board 01 — the live site's own rhythm). Everywhere else coral stays on lines and the motif: rules, the cable-span fan, chart highlights (board 02 — lines and motif only). Never a photo wash, a gradient or a heading colour.",
       "Bridges open and close, material closes in: every deck opens on a full-bleed Dutch bridge under an ink scrim and closes on one (steel vignette — contrast up); section dividers carry a bridge or a steel macro behind a large numeral; cable strands, rivets and plate sit behind content as flat, monotone backgrounds (steel flat — contrast down).",
       "One family: Montserrat everywhere — 300 sentence-case display headings, 400 body, 500 caps labels tracked .18em. No second face, no uppercase headings.",
       "Display-led scale: one very large headline per surface, everything else at body size — 'The One Thing' as typography.",
       "Left rail: a permanent narrow rail (1/3) carries labels, dates, numerals and the mark; the wide column (2/3) carries the argument. Tables follow it — a caps label column, a grey header row.",
       "Engineered restraint: the cable-span fan is the single identity mark — a small coral corner signature at a fixed size; as a surface pattern it stays under 12%. Icons are 1px hairline, square caps, no fill. Motion draws like a span being built (480ms) and settles.",
-      "Ruler/luxury surface kept, refined: airy spacing, deep soft shadows with 12px corners, outline ink buttons with coral only on hover, a 3px coral rule down every document page. The Sage strategic identity is unchanged."
+      "Ruler/luxury surface kept, refined: airy spacing, deep soft shadows with 12px corners, outline ink buttons with coral only on hover, a 3px coral rule down every document page. On the website, pictures and portraits touch edge to edge with square corners and no deep shadow, and the button on the coral band is filled ink. The Sage strategic identity is unchanged."
     ],
     "visualAxes": {
       "density": "spacious",

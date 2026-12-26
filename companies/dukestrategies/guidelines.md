@@ -123,7 +123,7 @@ Maintain a minimum clear space of **0.5x the logo height** on all sides. No text
 | **Paper** | `#FFFFFF` | 255, 255, 255 | Page background, content areas |
 | **Paper Alt** | `#F5F5F5` | 245, 245, 245 | Alternating sections, cards, sidebars, table header rows |
 
-**Canvas rhythm (board 01):** paper → paper → **coral block** → ink. The coral block is a full-bleed section that carries the key message in white type — the live site's own device, and the *only* place coral is a large fill. On ink, type is white and coral appears only on lines and the motif. Coral on paper fails WCAG contrast for text; it is a graphic accent, never a text colour.
+**Canvas rhythm (board 01):** paper → paper → **coral block** → ink. The coral block is a full-bleed section that carries the key message, in white type on slides and in print and in ink type on the website (white on coral is 2.5:1 and fails WCAG AA; ink is 7.4:1) — the live site's own device, and the *only* place coral is a large fill. On ink, type is white and coral appears only on lines and the motif. Coral on paper fails WCAG contrast for text; it is a graphic accent, never a text colour.
 
 ### Coral Scale
 
@@ -172,8 +172,8 @@ Categorical data series, in order: Coral `#FF7F66`, Dark `#222222`, Coral 700 `#
 
 **Do:**
 - Keep coral on lines and the motif: rules, the cable-span fan, chart highlights, the 3px document margin rule
-- Use the coral statement block once per surface — a full-bleed coral section, white type, the key message
-- Put type in white on ink and coral; in dark `#222222` on paper
+- Use the coral statement block once per surface — a full-bleed coral section with the key message; white type on slides and in print, ink type on the website
+- Put type in white on ink; on coral in white on slides and in print and in ink on the website; in dark `#222222` on paper
 - Let photography sit under the bottom-up ink scrim, never under coral
 
 **Don't:**
