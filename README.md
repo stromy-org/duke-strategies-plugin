@@ -68,21 +68,18 @@ Invoke any skill as `/duke-strategies:<skill>`. Most skills are **hosted** on a 
 | Skill | What it does |
 |-------|--------------|
 | `format-prepare-document` | Start here for any substantial document: plan the structure together, then produce it in the right format. |
-| `format-pptx-hd` | Create a new on-brand PowerPoint deck from scratch, in your own fonts and colours. |
-| `format-pptx` | Edit, review or analyse an existing PowerPoint file, including comments and speaker notes. |
+| `format-pptx` | Create a new on-brand PowerPoint deck in your own fonts and colours, or edit, review or analyse an existing one, including comments and speaker notes. |
 | `format-docx` | Create or edit Word documents, including tables of contents, headers and letterheads. |
-| `format-pdf-hd` | Produce a polished, on-brand PDF such as a proposal, report or one-pager, ready to send. |
+| `format-branded-pdf` | Produce a polished, on-brand PDF such as a proposal, report or one-pager, ready to send. |
 | `format-pdf` | Work with existing PDF files: pull out text and tables, merge, split, or fill in forms. |
 | `format-xlsx` | Create or analyse spreadsheets, with formulas, formatting and charts. |
 | `format-chart` | Turn your numbers into a clean, on-brand chart you can drop into any deliverable. |
 | `format-diagram` | Draw a process, structure or relationship as an on-brand diagram for your documents. |
-| `format-mermaid` | Sketch a quick diagram for documentation or a wiki, written as text rather than drawn by hand. |
-| `format-html-hd` | Build a polished slide deck as a single web page that opens offline and shares as one file. |
-| `format-html-reveal` | Build a shareable web-based slide deck you can click through in any browser, offline. |
+| `format-html-slide-deck` | Build a polished slide deck as a single web page that opens offline and shares as one file. |
 | `format-motion` | Add restrained, on-brand animation to a deck or web page so movement adds meaning, not noise. |
-| `format-video-hd` | Produce a short branded explainer video with animated titles, visuals and optional voiceover. |
+| `format-explainer-video` | Produce a short branded explainer video with animated titles, visuals and optional voiceover. |
 | `format-i18n` | Keep a deliverable's language versions in step — translate only what changed. |
-| `format-workspace-memory` | Keep a shared record of a project so work picks up where it left off instead of re-briefing. |
+| `format-project-record` | Keep a shared record of a project so work picks up where it left off instead of re-briefing. |
 
 ### Dutch public affairs research (nl-gov-data connector)
 
@@ -113,7 +110,7 @@ Invoke any skill as `/duke-strategies:<skill>`. Most skills are **hosted** on a 
 
 Strategic skills (`proposal`, `messaging-framework`, `press-release`, `organic-social-campaign`) draft the in-progress deliverable in a single **chat markdown artifact** — the deliverable canvas. Each section is iterated in that artifact: you give feedback in chat, the agent revises and re-emits the same artifact. The canvas — not chat scroll-back — is the source of truth for the document.
 
-Only after you explicitly sign off on the canvas does the agent hand the finalised sections to a formatter (`format-pptx-hd`, `format-docx`, `format-pdf-hd`) to render the branded document. One chat = one canvas; to revise later, reopen the chat or paste the markdown into a new one.
+Only after you explicitly sign off on the canvas does the agent hand the finalised sections to a formatter (`format-pptx`, `format-docx`, `format-branded-pdf`) to render the branded document. One chat = one canvas; to revise later, reopen the chat or paste the markdown into a new one.
 
 ## Architecture
 
