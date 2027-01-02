@@ -3,7 +3,7 @@
   "schemaVersion": 1,
   "version": "1.0",
   "generatedFrom": {
-    "charterSha": "dc7ace2ec55e24196118c4fdfbd7453b61b5ff67502b90c5dc41c2893938bc26",
+    "charterSha": "fbf16cb0ceba7b159e699fb4d19b19907d091a57f63f8dc68562bf7932a40408",
     "compiler": "1.0"
   },
   "tier": "producer",
@@ -896,7 +896,6 @@
     },
     "coverStyle": "photo-full-bleed",
     "dividerStyle": "photo-band-numeral",
-    "typeScale": "display-led",
     "motifPlacement": "corner-signature-small",
     "headingThreshold": 24,
     "accentCycleColors": [
@@ -923,14 +922,6 @@
     },
     "headingColor": "primary",
     "tableHeaderColor": "primary",
-    "accentRule": {
-      "position": "left-margin",
-      "width": "3pt",
-      "color": "accent",
-      "note": "board 02 DP3 — coral present on every page, never large"
-    },
-    "logoPlacement": "top-left",
-    "pageNumberPlacement": "bottom-right",
     "template": {
       "file": "templates/docx/styles.docx",
       "styleSpec": "templates/docx/styles.spec.json",
@@ -6725,6 +6716,6 @@
       "photo"
     ],
     "images_count": 113,
-    "sha256": "ae15fbac38735caa77375172a5e615f77396bf59e131a12ac6e9329a25fcd72b"
+    "sha256": "a6234981e99cf5a077830aa5c91a6ea1632a0bc59c3d8abb311deba46ed11851"
   }
 }

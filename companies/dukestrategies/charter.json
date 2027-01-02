@@ -2151,14 +2151,6 @@
     },
     "headingColor": "primary",
     "tableHeaderColor": "primary",
-    "accentRule": {
-      "position": "left-margin",
-      "width": "3pt",
-      "color": "accent",
-      "note": "board 02 DP3 — coral present on every page, never large"
-    },
-    "logoPlacement": "top-left",
-    "pageNumberPlacement": "bottom-right",
     "template": {
       "file": "templates/docx/styles.docx",
       "styleSpec": "templates/docx/styles.spec.json",
@@ -2192,7 +2184,6 @@
     },
     "coverStyle": "photo-full-bleed",
     "dividerStyle": "photo-band-numeral",
-    "typeScale": "display-led",
     "motifPlacement": "corner-signature-small"
   },
   "video": {
@@ -3283,54 +3274,6 @@
         "Stakeholder-proof strategies",
         "Space Mono"
       ]
-    },
-    "applications": {
-      "_note": "Board 02 (2026-09-07) application decisions — the machine-readable record. Renderers that expose a matching knob read it; the rest is authoring guidance.",
-      "typeScale": {
-        "id": "display-led",
-        "pick": "TS4 Display-led",
-        "rule": "one headline at 1.6× display, everything else at body size"
-      },
-      "charts": {
-        "id": "coral-on-ink",
-        "pick": "CH4 Coral on ink",
-        "rule": "coral and white series on the near-black canvas; grid at 14% white; see charter.plotly"
-      },
-      "tables": {
-        "id": "label-column",
-        "pick": "TB5 Label column",
-        "rule": "first column set as caps labels (the rail); header row grey #F5F5F5 on paper / #222 on ink; hairline row rules"
-      },
-      "deckCover": {
-        "id": "photo-full-bleed",
-        "pick": "CV1 Photo full-bleed",
-        "rule": "steel-vignette bridge, ink scrim, white display headline bottom-left, white mark, coral corner signature"
-      },
-      "deckDivider": {
-        "id": "photo-band-numeral",
-        "pick": "DV1 Photo band + numeral",
-        "rule": "bridge or steel macro behind a large section numeral and title, white on the scrim"
-      },
-      "documentPage": {
-        "id": "coral-margin-rule",
-        "pick": "DP3 Coral margin rule",
-        "rule": "3px coral rule down the left margin of every page; mark top-left; page number bottom-right"
-      },
-      "motifPlacement": {
-        "id": "corner-signature-small",
-        "pick": "MP1 Corner signature, small",
-        "rule": "one small coral fan, fixed size, top-right of a panel or the bottom of a slide"
-      },
-      "coralRoles": {
-        "id": "lines-motif-only",
-        "pick": "CR1 Lines and motif only",
-        "rule": "headings, links, bullets and numerals stay ink; coral = rules, motif, chart highlights, the coral block"
-      },
-      "imageryThemes": {
-        "id": "bridges + material-macro",
-        "pick": "TH3 + Material macro",
-        "rule": "bridges-span and bridge-structure open, close and divide; material-macro is background and divider stock"
-      }
     }
   },
   "templates": {
