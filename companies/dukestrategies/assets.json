@@ -985,8 +985,8 @@
     }
   ],
   "brand_context": {
-    "sha256": "aacc3a5cc5fc992547f06fa5c88ffebe81aa565f2e0011831374677791d9beaf",
+    "sha256": "a854476f895ebe1d0018ce901ef81f985afc637f825bd63de6e179696f3bd50f",
     "mime": "application/json",
-    "bytes": 245838
+    "bytes": 245549
   }
 }
